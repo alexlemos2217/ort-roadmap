@@ -1,0 +1,534 @@
+{
+  "courses": [
+    {
+      "id": "programacion-1",
+      "code": "PROG1",
+      "name": "Programación 1",
+      "semester": 1,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [],
+      "status": "aprobada_exoneracion",
+      "grade": 87,
+      "completedDate": "2023-12-01",
+      "costType": "paga"
+    },
+    {
+      "id": "fundamentos-de-matematicas",
+      "code": "FMAT",
+      "name": "Fundamentos de Matemáticas",
+      "semester": 1,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [],
+      "status": "aprobada_examen",
+      "grade": 70,
+      "completedDate": "2026-02-01",
+      "costType": "paga"
+    },
+    {
+      "id": "taller-de-tecnologias-1",
+      "code": "TTEC1",
+      "name": "Taller de Tecnologías 1",
+      "semester": 1,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [],
+      "status": "aprobada_exoneracion",
+      "grade": 100,
+      "completedDate": "2025-12-01",
+      "costType": "paga"
+    },
+    {
+      "id": "administracion-general",
+      "code": "ADMG",
+      "name": "Administración General",
+      "semester": 1,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [],
+      "status": "aprobada_examen",
+      "grade": 100,
+      "completedDate": "2025-02-01",
+      "costType": "paga"
+    },
+    {
+      "id": "programacion-2",
+      "code": "PROG2",
+      "name": "Programación 2",
+      "semester": 2,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [],
+      "status": "aprobada_examen",
+      "grade": 84,
+      "completedDate": "2025-01-01",
+      "costType": "paga"
+    },
+    {
+      "id": "logica-y-matematica-discreta",
+      "code": "LMD",
+      "name": "Lógica y Matemática Discreta",
+      "semester": 2,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [],
+      "status": "en_curso",
+      "costType": "paga"
+    },
+    {
+      "id": "fundamentos-de-sistemas-de-informacion",
+      "code": "FSI",
+      "name": "Fundamentos de Sistemas de Información",
+      "semester": 2,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [],
+      "status": "en_curso",
+      "costType": "paga"
+    },
+    {
+      "id": "estructuras-de-datos-y-algoritmos-1",
+      "code": "EDA1",
+      "name": "Estructuras de Datos y Algoritmos 1",
+      "semester": 3,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [
+        {
+          "courseId": "logica-y-matematica-discreta",
+          "type": "P"
+        }
+      ],
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "fundamentos-de-ingenieria-de-software",
+      "code": "FIS",
+      "name": "Fundamentos de Ingeniería de Software",
+      "semester": 3,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [],
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "marketing-mercados-y-productos-digitales",
+      "code": "MMPD",
+      "name": "Marketing, Mercados y Productos Digitales",
+      "semester": 3,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [],
+      "status": "aprobada_exoneracion",
+      "grade": 88,
+      "completedDate": "2026-07-01",
+      "costType": "paga"
+    },
+    {
+      "id": "bases-de-datos-1",
+      "code": "BD1",
+      "name": "Bases de Datos 1",
+      "semester": 3,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [],
+      "status": "aprobada_exoneracion",
+      "grade": 90,
+      "completedDate": "2026-07-01",
+      "costType": "paga"
+    },
+    {
+      "id": "taller-de-visualizacion-de-datos-y-storytelling",
+      "code": "T-AYO",
+      "name": "Taller de Visualización de Datos y Storytelling",
+      "semester": 3.5,
+      "category": "taller",
+      "milestone": "analista",
+      "prerequisites": [],
+      "status": "aprobada_exoneracion",
+      "grade": 75,
+      "completedDate": "2026-03-01",
+      "costType": "gratuita"
+    },
+    {
+      "id": "infraestructura",
+      "code": "INFRA",
+      "name": "Infraestructura",
+      "semester": 4,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [],
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "diseno-de-aplicaciones-1",
+      "code": "DA1",
+      "name": "Diseño de Aplicaciones 1",
+      "semester": 4,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [
+        {
+          "courseId": "estructuras-de-datos-y-algoritmos-1",
+          "type": "P"
+        },
+        {
+          "courseId": "fundamentos-de-ingenieria-de-software",
+          "type": "P"
+        }
+      ],
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "probabilidad-y-estadistica-aplicada",
+      "code": "PEA",
+      "name": "Probabilidad y Estadística Aplicada",
+      "semester": 4,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [],
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "bases-de-datos-2",
+      "code": "BD2",
+      "name": "Bases de Datos 2",
+      "semester": 4,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [
+        {
+          "courseId": "logica-y-matematica-discreta",
+          "type": "P"
+        }
+      ],
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "taller-liderazgo-negociacion-y-comunicacion",
+      "code": "T-LNC",
+      "name": "Taller: Liderazgo, Negociación y Comunicación",
+      "semester": 4.5,
+      "category": "taller",
+      "milestone": "analista",
+      "prerequisites": [],
+      "status": "pendiente",
+      "costType": "gratuita"
+    },
+    {
+      "id": "redes",
+      "code": "REDES",
+      "name": "Redes",
+      "semester": 5,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [
+        {
+          "courseId": "infraestructura",
+          "type": "P"
+        }
+      ],
+      "standingRequired": 9,
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "metodos-cuantitativos-para-los-negocios",
+      "code": "MCN",
+      "name": "Métodos Cuantitativos para los Negocios",
+      "semester": 5,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [
+        {
+          "courseId": "probabilidad-y-estadistica-aplicada",
+          "type": "P"
+        }
+      ],
+      "standingRequired": 9,
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "analisis-y-diseno-funcional",
+      "code": "ADF",
+      "name": "Análisis y Diseño Funcional",
+      "semester": 5,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [
+        {
+          "courseId": "fundamentos-de-ingenieria-de-software",
+          "type": "P"
+        }
+      ],
+      "standingRequired": 9,
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "diseno-de-aplicaciones-2",
+      "code": "DA2",
+      "name": "Diseño de Aplicaciones 2",
+      "semester": 5,
+      "category": "core",
+      "milestone": "analista",
+      "prerequisites": [
+        {
+          "courseId": "diseno-de-aplicaciones-1",
+          "type": "P"
+        },
+        {
+          "courseId": "fundamentos-de-ingenieria-de-software",
+          "type": "P"
+        }
+      ],
+      "standingRequired": 9,
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "taller-de-seguridad-informatica",
+      "code": "T-SEG",
+      "name": "Taller de Seguridad Informática",
+      "semester": 5.5,
+      "category": "taller",
+      "milestone": "analista",
+      "prerequisites": [
+        {
+          "courseId": "infraestructura",
+          "type": "T"
+        }
+      ],
+      "standingRequired": 12,
+      "status": "pendiente",
+      "costType": "gratuita"
+    },
+    {
+      "id": "programacion-de-redes",
+      "code": "PRED",
+      "name": "Programación de Redes",
+      "semester": 6,
+      "category": "core",
+      "milestone": "licenciado",
+      "prerequisites": [
+        {
+          "courseId": "diseno-de-aplicaciones-1",
+          "type": "P"
+        },
+        {
+          "courseId": "infraestructura",
+          "type": "P"
+        }
+      ],
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "ingenieria-de-software-agil-1",
+      "code": "ISA1",
+      "name": "Ingeniería de Software Ágil 1",
+      "semester": 6,
+      "category": "core",
+      "milestone": "licenciado",
+      "prerequisites": [],
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "sistemas-inteligentes-machine-learning",
+      "code": "SI-ML",
+      "name": "Sistemas Inteligentes (Machine Learning)",
+      "semester": 6,
+      "category": "core",
+      "milestone": "licenciado",
+      "prerequisites": [
+        {
+          "courseId": "estructuras-de-datos-y-algoritmos-1",
+          "type": "P"
+        },
+        {
+          "courseId": "probabilidad-y-estadistica-aplicada",
+          "type": "P"
+        }
+      ],
+      "standingRequired": 12,
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "bases-de-datos-3",
+      "code": "BD3",
+      "name": "Bases de Datos 3",
+      "semester": 6,
+      "category": "core",
+      "milestone": "licenciado",
+      "prerequisites": [],
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "electiva-1",
+      "code": "ELEC1",
+      "name": "Electiva 1",
+      "semester": 6,
+      "category": "electiva",
+      "milestone": "licenciado",
+      "prerequisites": [],
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "ingenieria-de-productos-de-software",
+      "code": "IPS",
+      "name": "Ingeniería de Productos de Software",
+      "semester": 7,
+      "category": "core",
+      "milestone": "licenciado",
+      "prerequisites": [],
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "arquitecturas-empresariales",
+      "code": "ARQE",
+      "name": "Arquitecturas Empresariales",
+      "semester": 7,
+      "category": "core",
+      "milestone": "licenciado",
+      "prerequisites": [
+        {
+          "courseId": "analisis-y-diseno-funcional",
+          "type": "P"
+        }
+      ],
+      "standingRequired": 16,
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "finanzas-y-valoracion-de-proyectos",
+      "code": "FVP",
+      "name": "Finanzas y Valoración de Proyectos",
+      "semester": 7,
+      "category": "core",
+      "milestone": "licenciado",
+      "prerequisites": [],
+      "standingRequired": 16,
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "gestion-de-la-informacion-big-data",
+      "code": "GI-BD",
+      "name": "Gestión de la Información (Big Data)",
+      "semester": 7,
+      "category": "core",
+      "milestone": "licenciado",
+      "prerequisites": [
+        {
+          "courseId": "bases-de-datos-2",
+          "type": "P"
+        },
+        {
+          "courseId": "diseno-de-aplicaciones-1",
+          "type": "P"
+        },
+        {
+          "courseId": "infraestructura",
+          "type": "P"
+        }
+      ],
+      "standingRequired": 16,
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "electiva-2",
+      "code": "ELEC2",
+      "name": "Electiva 2",
+      "semester": 7,
+      "category": "electiva",
+      "milestone": "licenciado",
+      "prerequisites": [],
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "taller-innovacion-y-emprendedurismo",
+      "code": "T-IYE",
+      "name": "Taller: Innovación y Emprendedurismo",
+      "semester": 7.5,
+      "category": "taller",
+      "milestone": "licenciado",
+      "prerequisites": [],
+      "status": "pendiente",
+      "costType": "gratuita"
+    },
+    {
+      "id": "estrategia-de-negocios",
+      "code": "ENEG",
+      "name": "Estrategia de Negocios",
+      "semester": 8,
+      "category": "core",
+      "milestone": "licenciado",
+      "prerequisites": [],
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "sistemas-de-soporte-de-decision",
+      "code": "SSD",
+      "name": "Sistemas de Soporte de Decisión",
+      "semester": 8,
+      "category": "core",
+      "milestone": "licenciado",
+      "prerequisites": [],
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "electiva-3",
+      "code": "ELEC3",
+      "name": "Electiva 3",
+      "semester": 8,
+      "category": "electiva",
+      "milestone": "licenciado",
+      "prerequisites": [],
+      "status": "pendiente",
+      "costType": "paga"
+    },
+    {
+      "id": "proyecto",
+      "code": "PROY",
+      "name": "Proyecto",
+      "semester": 8,
+      "category": "core",
+      "milestone": "licenciado",
+      "prerequisites": [],
+      "status": "pendiente",
+      "costType": "paga"
+    }
+  ],
+  "budgetDefaults": {
+    "currency": "UYU",
+    "cuota1Materia": 7500,
+    "cuota2Materias": 15000,
+    "mesesFacturados": 12,
+    "horasSemanalesEstudio": 8.5,
+    "horasSemanalesPorRitmo": {
+      "1": 5.0,
+      "2": 8.5
+    },
+    "ritmoElegido": 2,
+    "inicioPlan": 2027,
+    "costoTalleres": 0
+  }
+}
